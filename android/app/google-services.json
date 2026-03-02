@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "574106986388",
+    "project_id": "tiktok-app-d34ea",
+    "storage_bucket": "tiktok-app-d34ea.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:574106986388:android:f9345b3a14f777365ad181",
+        "android_client_info": {
+          "package_name": "com.example.ecommerce"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD085Fa9_OCkGOlY2AKTzpdVRyU1W4pceE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
